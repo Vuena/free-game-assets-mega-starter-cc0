@@ -57,11 +57,11 @@ Every asset here is a taste of a bigger pack:
 
 - [Store Simulator Kit](https://vuena.itch.io/store-simulator-kit): realistic PBR shop assets
 - [Gas Station Simulator Kit](https://vuena.itch.io/gas-station-simulator-kit)
-- [Modular Apartment Interior Kit](https://vuena.itch.io/modular-apartment-interior-kit): 153 models
+- [Modular Apartment Interior Kit](https://vuena.itch.io/modular-apartment-interior-kit): modular home interiors and furniture
 - [Factory Simulator Kit](https://vuena.itch.io/factory-simulator-kit)
-- [48 Rigged Characters + 30 Animations](https://vuena.itch.io/blocky-characters-48)
+- [Rigged Blocky Characters + Animations](https://vuena.itch.io/blocky-characters-48)
 - [50 Low-Poly Toy Cars](https://vuena.itch.io/toy-cars-20)
-- [Cute Pets & Wildlife](https://vuena.itch.io/blocky-pets-wildlife): 36 rigged animals, 13 animations, 6 rideable mounts
+- [Cute Pets & Wildlife](https://vuena.itch.io/blocky-pets-wildlife): rigged animals, animation clips and rideable mounts
 - [Blocky Monsters](https://vuena.itch.io/blocky-halloween)
 - [Blocky Winter & Christmas](https://vuena.itch.io/blocky-winter-christmas)
 - [PSX Retro Horror Props Kit](https://vuena.itch.io/psx-retro-horror-props-kit)
